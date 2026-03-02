@@ -5,7 +5,7 @@ Persona-adaptive customer support assistant built with Python, Streamlit, and op
 ## Demo Video (Note: please use 1080 P and wear headphone/earphones)
 
 [Google drive link](https://drive.google.com/file/d/1NuM59qal2mlA5esIN0sItxOaT8Vx19km/view?usp=drive_link)
-*Please use earphones/headphones if not able to hear voice properly, thankyou *
+*Please use earphones/headphones if not able to hear voice properly, thankyou*
 
 ## Features
 
